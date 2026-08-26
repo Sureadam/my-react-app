@@ -19,11 +19,19 @@ const Message = () => {
             <p className="text-sm font-bold uppercase tracking-[0.3em] text-[#10B981]">Get in touch</p>
           </div>
 
-          <div className="mt-8 flex flex-col gap-8 lg:flex-row lg:items-end lg:justify-between">
+          <div className="mt-8 flex flex-col gap-8 lg:flex-row lg:items-start lg:justify-between">
             <p className="max-w-2xl text-3xl font-semibold leading-tight text-white sm:text-4xl md:text-5xl">
               If you’re building something thoughtful, I’d love to hear about it.
             </p>
-            <a href="mailto:adamjamiu229@gmail.com" className="rounded-full border border-[#10B981] bg-[#10B981] px-5 py-2.5 text-sm font-bold text-[#050505] transition-transform duration-300 hover:scale-[1.02]">
+
+            <a
+              href="mailto:adamjamiu229@gmail.com"
+              onClick={(e) => {
+                e.preventDefault()
+                window.location.href = 'mailto:adamjamiu229@gmail.com'
+              }}
+              className="self-start inline-flex rounded-full border border-[#10B981] bg-[#10B981] px-5 py-2.5 text-sm font-bold text-[#050505] transition-transform duration-300 hover:scale-[1.02]"
+            >
               Say hello
             </a>
           </div>

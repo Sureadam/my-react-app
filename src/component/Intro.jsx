@@ -28,14 +28,28 @@ const Intro = () => {
             </p>
 
             <div className="flex flex-wrap gap-4">
-              <button className="group relative overflow-hidden rounded-full border border-[#10B981] bg-[#10B981] px-5 py-2.5 text-sm font-bold text-[#050505] transition-colors duration-300 md:px-6">
+              <button
+                type="button"
+                onClick={() => {
+                  const el = document.getElementById('works')
+                  if (el) el.scrollIntoView({ behavior: 'smooth' })
+                }}
+                className="group relative overflow-hidden rounded-full border border-[#10B981] bg-[#10B981] px-5 py-2.5 text-sm font-bold text-[#050505] transition-colors duration-300 md:px-6"
+              >
                 <span className="absolute inset-y-0 left-0 z-0 w-0 bg-[#34d399] transition-all duration-300 ease-out group-hover:w-full" />
                 <span className="relative z-10 inline-flex items-center gap-3">
                   <span>View My Work</span>
                   <FaArrowRight className="transition-transform duration-300 ease-out group-hover:translate-x-2" />
                 </span>
               </button>
-              <button className="rounded-full border border-white/10 bg-white/5 px-5 py-2.5 text-sm font-semibold text-slate-100 transition duration-300 hover:border-emerald-400/40 hover:bg-emerald-500/10 md:px-6">
+              <button
+                type="button"
+                onClick={() => {
+                  const el = document.getElementById('message')
+                  if (el) el.scrollIntoView({ behavior: 'smooth' })
+                }}
+                className="rounded-full border border-white/10 bg-white/5 px-5 py-2.5 text-sm font-semibold text-slate-100 transition duration-300 hover:border-emerald-400/40 hover:bg-emerald-500/10 md:px-6"
+              >
                 Let’s Connect
               </button>
             </div>
