@@ -22,7 +22,11 @@ const About = () => {
         <div className="mt-8 flex flex-col gap-8 lg:flex-row lg:items-start lg:justify-between">
           <div className="mx-auto w-full max-w-[320px] lg:mx-0 lg:w-[38%] lg:max-w-[360px]">
             <div className="overflow-hidden rounded-[1.8rem] border border-white/10 bg-slate-900/70 p-2 shadow-[0_20px_60px_rgba(2,6,23,0.35)]">
-              <img src={portrait} alt="Adam Jamiu" className="h-[280px] w-full rounded-[1.3rem] object-cover object-center sm:h-[320px] md:h-[360px] lg:h-[420px]" />
+              <img
+                src={portrait}
+                alt="Adam Jamiu"
+                className="w-full h-auto rounded-[1.3rem] object-cover object-center sm:h-[320px] md:h-[360px] lg:h-[420px]"
+              />
             </div>
           </div>
 
